@@ -1,0 +1,72 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "149daae4-a16d-11ef-88d3-c77439a224de",
+  "appTemplate": {
+    "experimentalFeatures": {
+      "object": {
+        "sourceControlTemplateDehydration": false
+      }
+    },
+    "pageCodeFolders": {
+      "object": {
+        "drafts_delete": {
+          "array": []
+        },
+        "query_draft_delete": {
+          "array": []
+        },
+        "draft_to_del": {
+          "array": []
+        },
+        "drafts_imported": {
+          "array": []
+        },
+        "import_file": {
+          "array": []
+        },
+        "query_draft_create": {
+          "array": []
+        },
+        "submit_drafts": {
+          "array": []
+        },
+        "process_queue": {
+          "array": []
+        },
+        "draft": {
+          "array": []
+        },
+        "drafts_succeeded": {
+          "array": []
+        },
+        "drafts_failed": {
+          "array": []
+        },
+        "table_error": {
+          "array": []
+        },
+        "Import_PO": {
+          "array": []
+        }
+      }
+    },
+    "notificationsSettings": {
+      "object": {
+        "globalQueryShowFailureToast": true,
+        "globalQueryShowSuccessToast": false,
+        "globalQueryToastDuration": 4.5
+      }
+    },
+    "isFetching": true,
+    "appThemeName": "Custom app theme",
+    "preloadedAppJSLinks": {
+      "array": [
+        "https://cdnjs.cloudflare.com/ajax/libs/fast-xml-parser/4.3.6/fxparser.min.js"
+      ]
+    },
+    "version": "3.334.0",
+    "responsiveLayoutDisabled": true,
+    "loadingIndicatorsDisabled": true
+  }
+}
